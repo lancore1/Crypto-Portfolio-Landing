@@ -5,11 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Atlas</title>
-    <link rel="icon" type="image/png" href="/images/Atlas-Windows-logo.ico" sizes="16x16">
+    <link rel="icon" type="image/x-icon" href="/images/Atlas-Windows-logo.ico" sizes="16x16">
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <header class="">
+    <!-- Шапка -->
+    <header class="site-header">
         <nav>
             <a href="#hero">
                 <img src="images/Atlas-logo.png" alt="Atlas" class="logo">
@@ -21,7 +23,7 @@
                 <li><a href="#benefits">Переваги</a></li>
             </ul>
 
-            <a download href="#donwload">
+            <a href="#">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <g clip-path="url(#clip0_3336_29853)">
                         <path
@@ -34,16 +36,17 @@
                     </g>
                     <defs>
                         <clipPath id="clip0_3336_29853">
-                            <rect width="24" height="24" fill="white" />
+                            <rect width="24" height="24" fill="wh@^ite" />
                         </clipPath>
                     </defs>
                 </svg>
-
                 Завантажити</a>
         </nav>
     </header>
-    <main>
-        <section class="hero-section">
+    <!-- Основний вміст -->
+    <main class="site-main">
+        <!-- Головний екран -->
+        <section id="hero" class="hero-section">
             <div class="hero-content">
                 <h1 class="hero-title">
                     Atlas - Crypto Portfolio Manager
@@ -60,7 +63,7 @@
 
                 <div class="hero-actions">
 
-                    <a class="download-button" download href="#">
+                    <a class="download-button" href="#">
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
                             <path fill="#000000"
                                 d="M67.328 67.331h60.669V128H67.328zm-67.325 0h60.669V128H.003zM67.328 0h60.669v60.669H67.328zM.003 0h60.669v60.669H.003z" />
@@ -76,6 +79,23 @@
             <div class="hero-preview">
                 <img src="images/dashboard.png" alt="Загальний огляд інвестиційних портфелів Atlas">
             </div>
+        </section>
+
+        <!-- Про застосунок -->
+        <section id="about" class="about-section">
+            <h2>Про Atlas</h2>
+
+            <p>
+                Atlas - безкоштовний десктопний застосунок для управління
+                персональними криптовалютними інвестиціями, орієнтований
+                на початківців та досвідчених інвесторів.
+            </p>
+
+            <p>
+                Застосунок допомагає систематизувати інформацію про активи,
+                відмовитися від ручних фінансових розрахунків та оцінювати
+                результати інвестиційної діяльності в єдиному робочому просторі.
+            </p>
         </section>
 
         <!-- Опис функціональних можливостей -->
@@ -138,7 +158,7 @@
                 </p>
 
                 <div class="analytics-grid">
-
+                    <!-- Картки аналітики -->
                     <div class="analytics-item">
                         <h4>Структура інвестиційного портфеля</h4>
 
@@ -179,6 +199,43 @@
                 </div>
             </section>
         </section>
+
+        <!-- Переваги застосунку -->
+        <section id="benefits" class="benefits-section">
+            <h2>Чому Atlas?</h2>
+
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <h3>Конфіденційність</h3>
+                    <p>Локальне збереження фінансових даних.</p>
+                </div>
+
+                <div class="benefit-item">
+                    <h3>Актуальність даних</h3>
+                    <p>Автоматичне оновлення ринкових цін.</p>
+                </div>
+
+                <div class="benefit-item">
+                    <h3>Автоматизація</h3>
+                    <p>Фінансові показники без ручних розрахунків.</p>
+                </div>
+
+                <div class="benefit-item">
+                    <h3>Підтримка конвертації USD/UAH</h3>
+                    <p>Відображення показників у зручній валюті.</p>
+                </div>
+
+                <div class="benefit-item">
+                    <h3>Зручність</h3>
+                    <p>Єдиний інтуїтивно зрозумілий інтерфейс.</p>
+                </div>
+
+                <div class="benefit-item">
+                    <h3>Безкоштовність</h3>
+                    <p>Повноцінне використання без платних підписок.</p>
+                </div>
+            </div>
+        </section>
     </main>
     <footer class="site-footer">
         <div class="footer-content">
@@ -196,7 +253,7 @@
                 </p>
             </div>
 
-            <!-- Навігація -->
+            <!-- Повторювана навігація -->
             <nav class="footer-nav" aria-label="Навігація у підвалі сайту">
                 <h2>Продукт</h2>
 
@@ -204,7 +261,6 @@
                     <li><a href="#about">Про Atlas</a></li>
                     <li><a href="#features">Можливості</a></li>
                     <li><a href="#benefits">Переваги</a></li>
-                    <li><a href="#how-it-works">Як це працює</a></li>
                     <li><a href="#download">Завантажити</a></li>
                 </ul>
             </nav>
@@ -227,7 +283,7 @@
                     </li>
 
                     <li>
-                        <a href="mailto:your-email@example.com">
+                        <a href="mailto:kravatok13345@gmail.com">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
                                 xmlns="http://www.w3.org/2000/svg">
                                 <path
@@ -254,10 +310,8 @@
                     </li>
                 </ul>
             </div>
-
         </div>
 
-        <!-- Нижня частина Footer -->
         <div class="footer-bottom">
             <p>© 2026 Atlas. Усі права захищено.</p>
         </div>
