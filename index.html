@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="uk-UA">
 
 <head>
     <meta charset="UTF-8">
@@ -10,8 +10,12 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="/css/styles.css">
-    <link rel="stylesheet" href="/css/styles_adaptive.css">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/styles_modal.css">
+    <link rel="stylesheet" href="./css/styles_adaptive.css">
+
+    <script type="module" src="./js/modal.js" defer></script>
+    <script type="module" src="./js/main.js" defer></script>
 </head>
 
 <body>
@@ -26,6 +30,52 @@
                 <li><a href="#about">Про Atlas</a></li>
                 <li><a href="#features">Можливості</a></li>
                 <li><a href="#benefits">Переваги</a></li>
+                <!-- Випадаюче меню підтримки -->
+                <li class="dropdown">
+                    <button type="button" id="supportMenuBtn" class="dropdown-btn" aria-expanded="false"
+                        aria-controls="supportMenu">
+                        Підтримка
+                        <img src="./images/arrow-down-icon.png" alt="Іконка відкриття/закриття випадаючого списку">
+                    </button>
+
+                    <ul id="supportMenu" class="dropdown-menu">
+                        <li>
+                            <button type="button" class="dropdown-item" data-category="general">
+                                Питання
+                            </button>
+                        </li>
+
+                        <li>
+                            <button type="button" class="dropdown-item" data-category="support">
+                                Технічна підтримка
+                            </button>
+                        </li>
+
+                        <li>
+                            <button type="button" class="dropdown-item" data-category="bug">
+                                Повідомити про помилку
+                            </button>
+                        </li>
+
+                        <li>
+                            <button type="button" class="dropdown-item" data-category="suggestion">
+                                Запропонувати вдосконалення
+                            </button>
+                        </li>
+
+                        <li>
+                            <button type="button" class="dropdown-item" data-category="feedback">
+                                Залишити відгук
+                            </button>
+                        </li>
+
+                        <li>
+                            <button type="button" class="dropdown-item" data-category="other">
+                                Інше
+                            </button>
+                        </li>
+                    </ul>
+                </li>
                 <li>
                     <a href="#" class="header-download-btn">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -88,7 +138,7 @@
         </section>
 
         <!-- Про застосунок -->
-        <section id="about" class="about-section">
+        <section id="about" class="about-section reveal reveal-down-to-up">
             <h2>Про Atlas</h2>
 
             <p>
@@ -114,7 +164,7 @@
             </p>
 
             <!-- Управління портфелями -->
-            <div class="feature-item">
+            <div class="feature-item reveal reveal-down-to-up">
                 <div class="feature-content">
                     <h3>Управління інвестиційними портфелями</h3>
 
@@ -130,7 +180,7 @@
             </div>
 
             <!-- Облік та моніторинг активів -->
-            <div class="feature-item">
+            <div class="feature-item reveal reveal-down-to-up">
                 <div class="feature-content">
                     <h3>Облік транзакцій та моніторинг активів</h3>
 
@@ -165,7 +215,7 @@
 
                 <div class="analytics-grid">
                     <!-- Картки аналітики -->
-                    <div class="analytics-item">
+                    <div class="analytics-item reveal reveal-down-to-up">
                         <h4>Структура інвестиційного портфеля</h4>
 
                         <p>
@@ -177,7 +227,7 @@
                             loading="lazy">
                     </div>
 
-                    <div class="analytics-item">
+                    <div class="analytics-item reveal reveal-down-to-up">
                         <h4>Динаміка вартості та дохідності</h4>
 
                         <p>
@@ -190,7 +240,7 @@
                             loading="lazy">
                     </div>
 
-                    <div class="analytics-item">
+                    <div class="analytics-item reveal reveal-down-to-up">
                         <h4>Порівняння інвестиційних стратегій</h4>
 
                         <p>
@@ -211,32 +261,32 @@
             <h2>Чому Atlas?</h2>
 
             <div class="benefits-grid">
-                <div class="benefit-item">
+                <div class="benefit-item reveal reveal-down-to-up">
                     <h3>Конфіденційність</h3>
                     <p>Локальне збереження фінансових даних.</p>
                 </div>
 
-                <div class="benefit-item">
+                <div class="benefit-item reveal reveal-down-to-up">
                     <h3>Актуальність даних</h3>
                     <p>Автоматичне оновлення ринкових цін.</p>
                 </div>
 
-                <div class="benefit-item">
+                <div class="benefit-item reveal reveal-down-to-up">
                     <h3>Автоматизація</h3>
                     <p>Фінансові показники без ручних розрахунків.</p>
                 </div>
 
-                <div class="benefit-item">
+                <div class="benefit-item reveal reveal-down-to-up">
                     <h3>Підтримка конвертації USD/UAH</h3>
                     <p>Відображення показників у зручній валюті.</p>
                 </div>
 
-                <div class="benefit-item">
+                <div class="benefit-item reveal reveal-down-to-up">
                     <h3>Зручність</h3>
                     <p>Єдиний інтуїтивно зрозумілий інтерфейс.</p>
                 </div>
 
-                <div class="benefit-item">
+                <div class="benefit-item reveal reveal-down-to-up">
                     <h3>Безкоштовність</h3>
                     <p>Повноцінне використання без платних підписок.</p>
                 </div>
@@ -244,7 +294,7 @@
         </section>
     </main>
     <footer class="site-footer">
-        <div class="footer-content">
+        <div class="footer-content reveal reveal-down-to-up">
             <!-- Інформація про продукт -->
             <div class="footer-brand">
                 <a href="#hero">
@@ -331,8 +381,13 @@
                                         d="M0 4.4668V15.6591C0.0764574 16.8904 1.15673 17.0003 1.15673 17.0003H4.94877L4.94014 8.06709L0 4.4668Z"
                                         fill="#4285F4" />
                                 </svg>
-                                Зворотний зв'язок
+                                Gmail
                             </a>
+                        </li>
+                        <li>
+                            <button type="button" id="openFeedbackBtn" class="feedback-btn">
+                                Зворотний зв'язок
+                            </button>
                         </li>
                     </ul>
                 </div>
@@ -342,6 +397,19 @@
             <p>© 2026 Atlas. Усі права захищено.</p>
         </div>
     </footer>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <button id="closeModal" class="modal-close" type="button" aria-label="Закрити">
+                <img id="closeModalIcon" src="./images/close-icon.png" alt="Іконка для закриття форми">
+            </button>
+            <div id="modalBody">
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="./js/modal.js"></script>
+    <script type="module" src="./js/main.js"></script>
 </body>
 
 </html>

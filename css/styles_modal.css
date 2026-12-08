@@ -1,0 +1,213 @@
+/* Заголовок та опис форми */
+.feedback-section h1,
+.feedback-section h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.45rem;
+    font-weight: 600;
+    color: #262335;
+}
+
+.feedback-section p {
+    margin: 0 0 1.5rem;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    color: #5c5870;
+}
+
+/* Сітка форми та полів */
+.feedback-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.form-field label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #36324a;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.6rem 0.75rem;
+    font-family: inherit;
+    font-size: 0.92rem;
+    color: #262335;
+    background-color: #faf9fd;
+    border: 1.5px solid #d8d4e8;
+    border-radius: 0.2rem;
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+    color: #9893ad;
+}
+
+.form-field textarea {
+    resize: none;
+    min-height: 100px;
+    max-height: 250px;
+    width: 100%;
+    field-sizing: content;
+}
+/* Стан при фокусі */
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    outline: none;
+    border-color: #7062cd;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(112, 98, 205, 0.2);
+}
+
+/* Базові розміри та оформлення кнопок */
+#feedbackForm button {
+    min-height: 2.5rem;
+    padding: 0.55rem 1.25rem;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 1.2;
+    cursor: pointer;
+    border-radius: 0.2rem;
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.15s ease,
+        box-shadow 0.2s ease;
+}
+
+/* Основна кнопка відправки */
+#submit-btn {
+    background-color: #7062cd;
+    border: 1.5px solid #7062cd;
+    color: #ffffff;
+}
+
+/* Другорядна кнопка очищення */
+#reset-btn {
+    background-color: #f4f2fb;
+    border: 1.5px solid #dad5ee;
+    color: #4f449e;
+}
+
+/* Клас, що додає JS при наведенні курсора */
+#submit-btn.btn-hovered {
+    background-color: #7a69ea;
+    border-color: #5b4db7;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(112, 98, 205, 0.25);
+}
+
+#reset-btn.btn-hovered {
+    background-color: #e9e5f7;
+    border-color: #c5bce8;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(112, 98, 205, 0.25);
+}
+
+
+/* Базовий стан фону модального вікна (сховане вікно) */
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background-color: rgba(17, 24, 39, 0.55);
+    backdrop-filter: blur(2px);
+
+    /* Приховуємо без display: none, щоб працювала анімація закриття */
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease;
+}
+
+/* Клас, що описує стан коли модалка відкрита */
+.modal.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+/* Контейнер самої форми */
+.modal-content {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background-color: #ffffff;
+    border-radius: 0.35rem;
+    padding: 2rem 1.75rem;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+
+    scroll-behavior: auto;
+    overflow-y: auto;
+    opacity: 0;
+    transform: translateY(-25px) scale(0.95);
+    transition:
+        opacity 0.3s ease,
+        transform 0.3s ease;
+}
+
+/* Приховуємо скролбар у модальному вікні */
+.modal-content::-webkit-scrollbar {
+    display: none;
+}
+
+/* Активний стан контейнера форми */
+.modal.active .modal-content {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* Кнопка закриття модалки */
+#closeModal {
+    position: absolute;
+    top: 0.85rem;
+    right: 0.85rem;
+    padding: 0.35rem 0.65rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 0.2rem;
+    font-size: 0.9rem;
+    color: #6b7280;
+    cursor: pointer;
+    transition:
+        color 0.2s ease,
+        background-color 0.2s ease;
+}
+
+#closeModal:hover {
+    color: #7062cd;
+    background-color: rgba(112, 98, 205, 0.1);
+}
+
+#closeModalIcon {
+    box-sizing: border-box;
+    height: 1.5rem;
+    width: 1.5rem;
+}

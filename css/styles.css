@@ -476,3 +476,146 @@ a:hover {
     font-size: 0.875rem;
     margin: 0;
 }
+
+.feedback-btn {
+    background-color: transparent;
+    color: var(--text-primary);
+    border: 1px solid var(--accent-light-purple);
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    font-family: inherit;
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.feedback-btn:hover {
+    background-color: var(--accent-dark-purple);
+}
+
+/* Випадаюче меню підтримки */
+.dropdown {
+    position: relative;
+}
+
+/* Кнопка відкриття меню */
+.dropdown-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    background-color: transparent;
+    border: none;
+    padding: 0;
+
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--text-primary);
+
+    cursor: pointer;
+}
+
+.dropdown-btn:hover {
+    color: var(--text-secondary);
+}
+
+/* Іконка випадаючого меню */
+.dropdown-btn img {
+    width: 1rem;
+    height: 1rem;
+    object-fit: contain; /* Зберігаємо пропорції зображення */
+    transition: transform 0.3s;
+}
+
+/* Розвертаємо іконку стрілки, якщо список відкритий */
+.dropdown-btn[aria-expanded="true"] img {
+    transform: rotate(180deg);
+}
+
+/* Випадаючий список */
+.site-header nav .dropdown-menu {
+    position: absolute;
+    top: calc(100% + 1rem); /* Відступ від кнопки */
+    right: 0;
+    z-index: 100;
+
+    width: max-content; /* Автоматичне визначення ширини залежно від вмісту */
+    max-width: calc(100vw - 2rem);
+    padding: 0.375rem;
+
+    background-color: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: 0.5rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+/* Пункти випадаючого меню */
+.dropdown-item {
+    display: block; /* Робимо кнопку блочною, щоб вона займала всю ширину контейнера */
+    width: 100%;
+    padding: 0.75rem 1rem;
+
+    background-color: transparent;
+    border: none;
+    border-radius: 0.25rem;
+
+    font-family: inherit;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+    text-align: left;
+
+    cursor: pointer;
+    transition:
+        background-color 0.2s,
+        color 0.2s;
+}
+
+.dropdown-item:hover {
+    background-color: var(--card-background-light);
+    color: var(--text-primary);
+}
+
+.dropdown-btn:focus-visible,
+.dropdown-item:focus-visible {
+    outline: 2px solid var(--accent-light-purple);
+    outline-offset: 2px;
+}
+
+/* Анімація випадаючого меню */
+.dropdown-menu {
+    opacity: 0;
+    visibility: hidden;
+    translate: 0 -10px;
+
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease,
+        translate 0.3s ease;
+}
+
+/* Відкритий стан меню */
+.dropdown-menu.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Початковий стан */
+.reveal {
+    opacity: 0;
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+}
+/* Початкове зміщення знизу вгору */
+.reveal-down-to-up {
+    transform: translateY(30px);
+}
+
+/* Активний стан */
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
