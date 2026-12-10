@@ -1,0 +1,97 @@
+/* Основна кольорова палітра сайту */
+:root {
+    --bs-body-bg: var(--dark-background);
+    --bs-body-color: var(--bs-primary);
+    --bs-body-font-family: "Roboto", sans-serif;
+    --bs-border-color: #29344a;
+
+    --bs-primary: #f8fafc;
+    --bs-primary-rgb: var(--type-news-badge-color-rgb);
+    --bs-secondary: #94a3b8;
+    --bs-secondary-color: var(--bs-secondary);
+
+    --accent-purple: #7c3aed;
+    --accent-dark-purple: #5b21b6;
+    --accent-neon-purple: #6c5ce7;
+    --accent-light-purple: #8b5cf6;
+
+    --dark-background: #0b1020;
+    --card-background: #151c2e;
+    --card-background-light: #1b2438;
+
+    --type-news-badge-color-rgb: 127, 140, 170;
+}
+
+
+body {
+    font-family: var(--bs-body-font-family);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--bs-primary);
+    background-color: var(--dark-background);
+    overflow-wrap: break-word;
+}
+
+/* Налаштування загловків */
+h1,
+h2,
+h3,
+h4 {
+
+    margin: 0 0 1rem;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+h4 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+/* Абзаци */
+p {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+/* Посилання */
+a {
+    text-decoration: none;
+}
+
+/* Для посилань у меню */
+.navbar-nav .nav-link {
+    color: var(--bs-primary);
+}
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--bs-secondary);
+}
+
+/* Для кнопок-посилань */
+.btn-primary {
+    --bs-btn-bg: var(--accent-purple);
+    --bs-btn-border-color: var(--accent-purple);
+    --bs-btn-hover-bg: var(--accent-dark-purple);
+    --bs-btn-hover-border-color: var(--accent-dark-purple);
+}
+

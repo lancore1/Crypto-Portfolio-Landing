@@ -1,0 +1,116 @@
+/* Заголовок і підзаголовок сторінки */
+#pageTitle {
+    font-size: 2rem;
+}
+
+main .lead {
+    color: var(--bs-secondary);
+    font-size: 1rem;
+    max-width: 43.75rem;
+    margin: 0 auto;
+}
+
+/* Картка новини */
+.news-card {
+    background-color: var(--card-background);
+    border: 1px solid var(--bs-border-color);
+    border-radius: 0.75rem;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.2s ease;
+}
+
+.news-card:hover,
+.news-card.hovered {
+    box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.35);
+    transform: translateY(-10px);
+}
+
+.news-card:hover,
+.news-card.hovered,
+.news-card.selected {
+    border-color: var(--accent-light-purple);
+}
+
+/* Зображення в картці */
+.news-card .card-img-top {
+    aspect-ratio: 16 / 9; /* Зберігає співвідношення сторін 16:9 */
+    object-fit: cover; /* Щоб зображення заповнювло контейнер без спотворення */
+    border-bottom: 1px solid var(--bs-border-color);
+}
+
+.news-card .card-body {
+    padding: 1rem;
+}
+
+/* Бейдж категорії */
+.news-card .badge {
+    font-weight: 500;
+    padding: 0.4rem 0.75rem;
+    border-radius: 0.1rem;
+}
+
+.text-bg-primary {
+    background-color: var(--type-news-color);
+}
+
+.news-card .card-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 0.75rem;
+}
+
+.news-card .extra-info {
+    color: var(--bs-secondary);
+    margin-bottom: 1.5rem;
+}
+
+/* Кнопка «Читати далі» */
+.news-card .read-more {
+    font-weight: 600;
+    padding: 0.65rem 1.25rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 16px rgba(124, 58, 237, 0.25);
+    transition:
+        background-color 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.news-card .read-more:hover {
+    box-shadow: 0 2px 10px rgba(91, 33, 182, 0.35);
+}
+
+/* Планшети */
+@media (min-width: 768px) {
+    #pageTitle {
+        font-size: 2.5rem;
+    }
+
+    .news-card .card-body {
+        padding: 1.5rem;
+    }
+
+    .news-card .card-title {
+        font-size: 1.25rem;
+    }
+
+    .news-card .extra-info {
+        min-height: 4lh;
+    }
+}
+
+/* Десктоп */
+@media (min-width: 1024px) {
+    #pageTitle {
+        font-size: 3rem;
+    }
+
+    main .lead {
+        font-size: 1.125rem;
+    }
+}
